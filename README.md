@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Marianthi! 👋
 
-<!--
-**manimari/manimari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Software Developer** with a strong foundation in **Applied Mathematics (M.Sc.)** and Data Science. I focus on building efficient, scalable software solutions, with a particular interest in data-driven backend applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Core Competencies & Technologies
+* **Programming Languages:** Python, SQL
+* **Backend & API Development:** FastAPI, Flask, Pytest, REST APIs
+* **Databases & Data Engineering:** PostgreSQL, SQLAlchemy, MongoDB, ETL Pipelines, Data Parsing (e.g., LiDAR / OpenLABEL standards)
+* **DevOps & Tools:** Docker, Git, AWS (Basics)
+
+---
+
+### 🌐 Open to Opportunities
+* **Roles:** Python Developer | Backend Engineer | Data Engineer
+* **Setup:** 100% Remote (Greece / EU) | Full-time, Part-time, or B2B Contractor
+* **Languages:** German (C2 / Native level), Greek (Native), English (Fluent), French (Fluent)
+
+---
+
+📬 **Connect with me:** [LinkedIn](www.linkedin.com/in/marianthi-maniou)
