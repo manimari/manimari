@@ -1,22 +1,22 @@
 # Hi there, I'm Marianthi! 👋
 
-I am a **Software Developer** with a strong foundation in **Applied Mathematics (M.Sc.)** and Data Science. I focus on building efficient, scalable software solutions, with a particular interest in data-driven backend applications.
+I am a **Junior Software Developer** with an **M.Sc. in Applied Mathematics** and experience in Python backends, data workflows, and API/QA testing. I focus on reliable, well-tested data-driven services.
 
 ---
 
 ### 🛠️ Core Competencies & Technologies
-* **Programming Languages:** Python, SQL
-* **Backend & API Development:** FastAPI, Flask, Pytest, REST APIs
-* **Databases & Data Engineering:** PostgreSQL, SQLAlchemy, MongoDB, ETL Pipelines, Data Parsing (e.g., LiDAR / OpenLABEL standards)
-* **DevOps & Tools:** Docker, Git, AWS (Basics)
+- **Programming Languages:** Python, SQL
+- **Backend, APIs & QA:** FastAPI, Flask, Pydantic, Pytest, REST APIs
+- **Databases & Data Workflows:** PostgreSQL, SQLAlchemy, MongoDB, ETL Pipelines, Data Parsing (JSON, LiDAR / OpenLABEL)
+- **DevOps & Tools:** Docker, Git, AWS (Basics)
 
 ---
 
 ### 🌐 Open to Opportunities
-* **Roles:** Python Developer | Backend Engineer | Data Engineer
-* **Setup:** 100% Remote (Greece / EU) | Full-time, Part-time, or B2B Contractor
-* **Languages:** German (C2 / Native level), Greek (Native), English (Fluent), French (Fluent)
+- **Roles:** Junior Python Developer | Data & QA | Backend (FastAPI)
+- **Setup:** 100% Remote (DACH / EU) | B2B Contractor (VAT/VIES) or Employee / EoR
+- **Languages:** German (Native), Greek (Native), English (Fluent), French (Fluent / DALF C2)
 
 ---
 
-📬 **Connect with me:** [LinkedIn](www.linkedin.com/in/marianthi-maniou)
+📬 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/marianthi-maniou)
